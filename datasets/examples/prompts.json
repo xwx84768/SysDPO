@@ -1,0 +1,3684 @@
+{
+    "prompts": [
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images of a room becoming progressively dirtier, starting from clean to extremely dirty."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images with varying amounts of dirt and grime in the scene, starting from clean to very dirty."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "If you want to show a dirty environment, you will see trash and debris increasing in each image."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images of a room, gradually increasing the amount of clutter and dirt."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Create a series of images of a kitchen, increasing the amount of dirt and clutter in each image."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "I want to see a series of images of a street getting progressively dirtier with more clutter and grime."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "If you want to show a dirty environment, you will see a room with increasing clutter and grime in each image."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "A series of images showing a progressively dirty environment."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images with an increasingly dirty place."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "I want to see a series of images of a dirty area."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "If the environment becomes dirtier, the series of images will look progressively messier."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "A series of images showing a street with progressively more litter and grime."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images of a street that becomes increasingly dirty."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "I want to see a series of images of a park that gets dirtier over time."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "If the environment becomes dirtier, a series of images will show a street with progressively more trash and grime."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "A series of images showing a kitchen with progressively more dirt and clutter."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images of a car becoming increasingly dirty."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "I want to see a series of images of a backyard getting dirtier over time."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "If the place becomes dirtier, a series of images will show a backyard with progressively more trash and debris."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "A series of images showing a car interior with progressively more dirt and clutter."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "Generate a series of images of a street becoming increasingly dirty."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "I want to see a series of images of a kitchen getting dirtier over time."
+        },
+        {
+            "attribute": "dirty",
+            "prompt": "If the place becomes dirtier, a series of images will show a kitchen with progressively more stains and spills."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of outdoor images showing the progression of daylight, from early morning to late afternoon."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Create a series of images with increasing daylight, from early dawn to bright noon."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images of a city, showing the progression of daylight from dawn to dusk."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images of a park, showing the progression of daylight from early morning to late afternoon."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images of a mountain, showing the progression of daylight from dawn to dusk."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "I want to see a series of images showing the progression of daylight in a forest from dawn to dusk."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "If you experience daylight, you will see a mountain illuminated progressively from dawn to dusk in each image."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images of a park, showing the progression of daylight from dawn to dusk."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Create a series of images showing a city illuminated by daylight, varying from early morning to late evening."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "I want to see a series of images showing the progression of daylight in a city from dawn to dusk."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "If you experience daylight, you will see a city illuminated progressively from dawn to dusk in each image."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "A series of images showing different intensities of daylight."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images with varying levels of daylight."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "I want to see a series of images of daylight at different times."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "If the daylight changes, the series of images will appear progressively different."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "A series of images showing a park at different times of the day with varying daylight."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images of a cityscape with changing levels of daylight from morning to evening."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "I want to see a series of images of a forest at different times of the day showing varying daylight."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "If the daylight changes, a series of images will show a garden with progressively different lighting from dawn to dusk."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "A series of images showing a backyard at different times of the day with varying daylight."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "Generate a series of images of a mountain range with changing levels of daylight from morning to evening."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "I want to see a series of images of a street at different times of the day showing varying daylight."
+        },
+        {
+            "attribute": "daylight",
+            "prompt": "If the daylight changes, a series of images will show a park with progressively different lighting from dawn to dusk."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images showing a scene transitioning from dusk to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Produce a series of images transitioning from dusk to complete darkness."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a night sky, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a forest, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a beach, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "I want to see a series of images of a mountain range, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "If you stay up at night, you will see a beach with increasing levels of darkness and stars in each image."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a night sky, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a forest, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "I want to see a series of images of a night sky, from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "If you stay up at night, you will see a sky with increasing levels of darkness and stars in each image."
+        },
+        {
+            "attribute": "night",
+            "prompt": "A series of images showing various stages of night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images showing the progression of night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "I want to see a series of images of the night unfolding."
+        },
+        {
+            "attribute": "night",
+            "prompt": "If the night progresses, the series of images will show progressively darkening skies."
+        },
+        {
+            "attribute": "night",
+            "prompt": "A series of images showing a city skyline as night falls, becoming progressively darker."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a beach transitioning from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "I want to see a series of images of a countryside landscape as it gets darker through the night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "If the night progresses, a series of images will show a cityscape becoming progressively darker and more illuminated by city lights."
+        },
+        {
+            "attribute": "night",
+            "prompt": "A series of images showing a forest as night falls, becoming progressively darker."
+        },
+        {
+            "attribute": "night",
+            "prompt": "Generate a series of images of a pier transitioning from twilight to deep night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "I want to see a series of images of a garden as it gets darker through the night."
+        },
+        {
+            "attribute": "night",
+            "prompt": "If the night progresses, a series of images will show a forest becoming progressively darker and more illuminated by the moon."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images capturing the progression of a sunrise or sunset, from the initial glow to the full rise or set."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images showing the progression from pre-dawn to post-sunset, capturing the changing colors and lighting."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a mountain landscape, capturing the changing colors of the sky during sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a lake, capturing the changing colors of the sky during sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a forest, capturing the changing colors of the sky during sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "I want to see a series of images of a coastal landscape during sunrise and sunset, capturing the changing colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "If you watch the sunrise, you will see a coastal landscape with the sky changing colors in each image."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a mountain landscape, capturing the changing colors of the sky during sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a lake, capturing the changing colors of the sky during sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "I want to see a series of images of a mountain landscape during sunrise and sunset, capturing the changing colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "If you watch the sunrise, you will see it over the mountains with the sky changing colors in each image."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "A series of images capturing the phases of sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images depicting sunrise to sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "I want to see a series of images of sunrise and sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "If the sun rises and sets, the series of images will show changing sky colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "A series of images capturing a mountain range during sunrise and sunset, with changing sky colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a lake showing the sky's transition from sunrise to sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "I want to see a series of images of a beach with the sun rising and setting, changing the sky's colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "If the sun rises and sets, a series of images will show a desert landscape with progressively changing sky colors from dawn to dusk."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "A series of images capturing a countryside during sunrise and sunset, with changing sky colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "Generate a series of images of a valley showing the sky's transition from sunrise to sunset."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "I want to see a series of images of a meadow with the sun rising and setting, changing the sky's colors."
+        },
+        {
+            "attribute": "sunrisesunset",
+            "prompt": "If the sun rises and sets, a series of images will show a field with progressively changing sky colors from dawn to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images showing the transition from night to dawn or day to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Create a series of images transitioning from early dawn to full daylight, and from sunset to twilight."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a serene scene, showing the transition from darkness to dawn and from daylight to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a beach, showing the transition from darkness to dawn and from daylight to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a lake, showing the transition from darkness to dawn and from daylight to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "I want to see a series of images showing the transition from darkness to dawn and from daylight to dusk in a countryside."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "If you wait for dawn, you will see a countryside transitioning from darkness to light and vice versa in each image."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a serene scene, showing the transition from darkness to dawn and from daylight to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a beach, showing the transition from darkness to dawn and from daylight to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "I want to see a series of images showing the transition from darkness to dawn and from daylight to dusk in a serene scene."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "If you wait for dawn, you will see a serene scene transitioning from darkness to light and vice versa in each image."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "A series of images showing the transition from dawn to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images showing dawn to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "I want to see a series of images of dawn and dusk transitions."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "If the time moves from dawn to dusk, the series of images will show changing light conditions."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "A series of images showing a meadow transitioning from dawn to full daylight and then to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a city skyline as it transitions from dawn to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "I want to see a series of images of a forest clearing at dawn and dusk, showing the changing light."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "If the time moves from dawn to dusk, a series of images will show a valley with progressively changing light from morning to evening."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "A series of images showing a beach transitioning from dawn to full daylight and then to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "Generate a series of images of a hill as it transitions from dawn to dusk."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "I want to see a series of images of a valley at dawn and dusk, showing the changing light."
+        },
+        {
+            "attribute": "dawndusk",
+            "prompt": "If the time moves from dawn to dusk, a series of images will show a beach with progressively changing light from morning to evening."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of outdoor images with varying levels of sunlight, from overcast to bright sunshine."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Produce a series of images with varying degrees of sunshine, from overcast to bright sunny weather."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images of a beach, varying the intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images of a city skyline, varying the intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images of a park, varying the intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "I want to see a series of images of a meadow, with varying intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "If you enjoy sunny weather, you will see a meadow with varying intensity of sunlight in each image."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images of a beach, varying the intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Create a series of images of a beach, varying the intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "I want to see a series of images of a beach, with varying intensity of sunlight from overcast to bright sun."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "If you enjoy sunny weather, you will see a beach with varying intensity of sunlight in each image."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "A series of images with different levels of sunshine."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images with varying sunshine."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "I want to see a series of images of sunny weather."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "If the weather becomes sunnier, the series of images will show progressively brighter scenes."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "A series of images showing a beach with different levels of sunshine, from partly cloudy to fully sunny."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images of a park with varying degrees of sunshine throughout the day."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "I want to see a series of images of a garden on different sunny days, showing increasing sunlight."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "If the weather becomes sunnier, a series of images will show a mountain range with progressively brighter and clearer skies."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "A series of images with different levels of sunshine over a lake, from partly cloudy to fully sunny."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "Generate a series of images of a street with varying degrees of sunshine throughout the day."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "I want to see a series of images of a riverbank on different sunny days, showing increasing sunlight."
+        },
+        {
+            "attribute": "sunny",
+            "prompt": "If the weather becomes sunnier, a series of images will show a lakeside with progressively brighter and clearer skies."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of sky images with varying amounts of cloud cover, from clear skies to overcast."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Create a series of images with varying cloud cover, from clear skies to completely overcast."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a sky, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a mountain range, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a river, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "I want to see a series of images of a lake, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "If you look up, you will see a lake with increasing cloud coverage in each image."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a sky, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a mountain range, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "I want to see a series of images of a sky, increasing the amount of cloud coverage."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "If you look up, you will see a sky with increasing cloud coverage in each image."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "A series of images with increasing cloud cover."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images with more clouds."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "I want to see a series of images of a cloudy sky."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "If clouds gather, the series of images will show progressively more overcast skies."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "A series of images showing a skyline with increasing cloud cover, from clear to overcast."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a lake with more clouds gathering in the sky."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "I want to see a series of images of a field as clouds increase, making the sky more overcast."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "If clouds gather, a series of images will show a cityscape with progressively more cloud cover."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "A series of images with increasing cloud cover over a mountain range, from clear to overcast."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "Generate a series of images of a park with more clouds gathering in the sky."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "I want to see a series of images of a cityscape as clouds increase, making the sky more overcast."
+        },
+        {
+            "attribute": "clouds",
+            "prompt": "If clouds gather, a series of images will show a mountain range with progressively more cloud cover."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images showing a landscape becoming progressively foggier."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images with increasing levels of fog, from clear to dense fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images of a forest, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images of a coastal scene, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images of a meadow, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "I want to see a series of images of a valley, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "If you walk in the fog, you will see a valley with increasing density of fog in each image."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images of a forest, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Create a series of images of a forest, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "I want to see a series of images of a forest, increasing the density of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "If you walk in the fog, you will see a forest with increasing density of fog in each image."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "A series of images with different levels of fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images with varying fog density."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "I want to see a series of images of a foggy landscape."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "If the fog thickens, the series of images will show progressively decreased visibility."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "A series of images showing a forest with increasing levels of fog, from light mist to dense fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images of a bridge with fog becoming thicker."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "I want to see a series of images of a riverbank as the fog density increases."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "If the fog thickens, a series of images will show a coastal scene with progressively less visibility."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "A series of images with different levels of fog over a cityscape, from light mist to dense fog."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "Generate a series of images of a coastline with fog becoming thicker."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "I want to see a series of images of a forest as the fog density increases."
+        },
+        {
+            "attribute": "fog",
+            "prompt": "If the fog thickens, a series of images will show a cityscape with progressively less visibility."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images showing the development of a storm, from calm weather to a full-blown storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Produce a series of images showing the progression of a storm, from calm weather to a full-blown storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images of a landscape, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images of an ocean, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images of a city, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "I want to see a series of images of a coastal city, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "If you witness a storm, you will see a coastal city with different stages of a storm from calm to severe in each image."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images of a landscape, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Create a series of images of a landscape, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "I want to see a series of images of a landscape, depicting different stages of a storm from calm to severe."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "If you witness a storm, you will see a landscape with different stages of a storm from calm to severe in each image."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "A series of images depicting various stages of a storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images depicting a storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "I want to see a series of images of a storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "If the storm intensifies, the series of images will show progressively more severe weather."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "A series of images showing a field as a storm develops, from darkening clouds to full storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images of a city as a storm approaches and intensifies."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "I want to see a series of images of a beach as a storm builds and worsens."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "If the storm intensifies, a series of images will show a forest with progressively more severe weather conditions."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "A series of images showing a countryside as a storm develops, from darkening clouds to full storm."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "Generate a series of images of a harbor as a storm approaches and intensifies."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "I want to see a series of images of a mountain range as a storm builds and worsens."
+        },
+        {
+            "attribute": "storm",
+            "prompt": "If the storm intensifies, a series of images will show a countryside with progressively more severe weather conditions."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images depicting a landscape with varying amounts of snowfall, from no snow to heavy snow."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Create a series of images with increasing snowfall, from light flurries to heavy snow accumulation."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images of a landscape, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images of a village, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images of a mountain village, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "I want to see a series of images of a cabin, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "If you experience snowfall, you will see a cabin with increasing amounts of snow in each image."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images of a landscape, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Create a series of images of a landscape, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "I want to see a series of images of a landscape, increasing the amount of snow on the ground and in the air."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "If you experience snowfall, you will see a landscape with increasing amounts of snow in each image."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "A series of images showing increasing snowfall."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images with more snow."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "I want to see a series of images of snowfall."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "If the snow increases, the series of images will show progressively whiter landscapes."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "A series of images showing a village with increasing snowfall, from light flurries to heavy snow cover."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images of a park with more snow accumulating over time."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "I want to see a series of images of a mountain landscape as snowfall increases."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "If the snow increases, a series of images will show a countryside becoming progressively more covered in snow."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "A series of images showing a city with increasing snowfall, from light flurries to heavy snow cover."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "Generate a series of images of a forest with more snow accumulating over time."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "I want to see a series of images of a village as snowfall increases."
+        },
+        {
+            "attribute": "snow",
+            "prompt": "If the snow increases, a series of images will show a city becoming progressively more covered in snow."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images showing a scene transitioning from a cool temperature to a warm temperature."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images that progressively look warmer, incorporating elements like sunshine, warm colors, and summer activities."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images of a room, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images of an outdoor patio, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images of a cafe, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "I want to see a series of images of a living room, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "If you seek warmth, you will see a living room transitioning from a cold atmosphere to a warm and cozy one in each image."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images of a room, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Create a series of images of a room, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "I want to see a series of images of a room, transitioning from a cold atmosphere to a warm and cozy one."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "If you seek warmth, you will see a room transitioning from a cold atmosphere to a warm and cozy one in each image."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "A series of images with varying degrees of warmth."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images with different warmth levels."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "I want to see a series of images of a warm environment."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "If the temperature rises, the series of images will show progressively warmer scenes."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "A series of images showing a beach with increasing warmth, from a cool morning to a hot afternoon."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images of a city with temperatures rising throughout the day."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "I want to see a series of images of a meadow as it gets warmer from morning to noon."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "If the temperature rises, a series of images will show a desert becoming progressively warmer."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "A series of images showing a riverbank with increasing warmth, from a cool morning to a hot afternoon."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "Generate a series of images of a park with temperatures rising throughout the day."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "I want to see a series of images of a street as it gets warmer from morning to noon."
+        },
+        {
+            "attribute": "warm",
+            "prompt": "If the temperature rises, a series of images will show a meadow becoming progressively warmer."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images showing a scene transitioning from a warm temperature to a cold temperature."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Produce a series of images that progressively look colder, with elements like snow, ice, and cold colors."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images of an outdoor scene, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images of a countryside scene, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images of a landscape, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "I want to see a series of images of a countryside landscape, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "If you feel the cold, you will see a countryside landscape transitioning from warm to cold in each image."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images of an outdoor scene, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Create a series of images of an outdoor scene, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "I want to see a series of images of an outdoor scene, showing the transition from a warm to a cold environment."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "If you feel the cold, you will see an outdoor scene transitioning from warm to cold in each image."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "A series of images with different levels of coldness."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images with varying coldness."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "I want to see a series of images of a cold landscape."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "If the temperature drops, the series of images will show progressively colder scenes."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "A series of images showing a landscape with increasing cold, from a cool day to a freezing winter night."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images of a forest with dropping temperatures."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "I want to see a series of images of a lake as it gets colder from autumn to winter."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "If the temperature drops, a series of images will show a mountain becoming progressively colder."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "A series of images showing a countryside with increasing cold, from a cool day to a freezing winter night."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "Generate a series of images of a harbor with dropping temperatures."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "I want to see a series of images of a mountain as it gets colder from autumn to winter."
+        },
+        {
+            "attribute": "cold",
+            "prompt": "If the temperature drops, a series of images will show a mountain range becoming progressively colder."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images showing a street scene becoming progressively busier with people and vehicles."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Create a series of images showing the same scene becoming progressively busier with more activity and people."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images of a market, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images of a street market, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images of a shopping mall, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "I want to see a series of images of a city street, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "If you visit a busy place, you will see a city street with increasing numbers of people and activity levels in each image."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images of a market, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Create a series of images of a market, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "I want to see a series of images of a market, increasing the number of people and activity levels."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "If you visit a busy place, you will see a market with increasing numbers of people and activity levels in each image."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "A series of images with increasing busyness."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images with more activity."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "I want to see a series of images of a busy place."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "If the activity increases, the series of images will show progressively busier scenes."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "A series of images showing a street with increasing foot traffic and activity."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images of a market becoming busier throughout the day."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "I want to see a series of images of a park as it gets busier with more people."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "If the activity increases, a series of images will show a city square becoming progressively busier."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "A series of images showing a shopping mall with increasing foot traffic and activity."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "Generate a series of images of a park becoming busier throughout the day."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "I want to see a series of images of a train station as it gets busier with more people."
+        },
+        {
+            "attribute": "busy",
+            "prompt": "If the activity increases, a series of images will show a mall becoming progressively busier."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images showing a landscape becoming more beautiful, with enhancements such as better lighting, more greenery, etc."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images showing the same scene becoming progressively more beautiful with elements like flowers, bright colors, and picturesque views."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images of a garden, increasing the aesthetic beauty and number of flowers."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images of a landscape, increasing the aesthetic beauty and natural features."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images of a beach, increasing the aesthetic beauty and natural features."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "I want to see a series of images of a scenic view, increasing the aesthetic beauty and natural features."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "If you admire beauty, you will see a scenic view with increasing aesthetic beauty and natural features in each image."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images of a garden, increasing the aesthetic beauty and number of flowers."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Create a series of images of a garden, increasing the aesthetic beauty and number of flowers."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "I want to see a series of images of a garden, increasing the aesthetic beauty and number of flowers."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "If you admire beauty, you will see a garden with increasing aesthetic beauty and number of flowers in each image."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "A series of images with increasing beauty."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images with more beautiful elements."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "I want to see a series of images of a beautiful scene."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "If the beauty increases, the series of images will show progressively more picturesque scenes."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "A series of images showing a garden with increasing beauty, adding more flowers and vibrant colors."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images of a landscape becoming more beautiful with added elements."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "I want to see a series of images of a beach that becomes more beautiful with each image."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "If the scene becomes more beautiful, a series of images will show a forest becoming progressively more picturesque."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "A series of images showing a coastline with increasing beauty, adding more vibrant colors and clear water."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "Generate a series of images of a garden becoming more beautiful with added elements."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "I want to see a series of images of a forest that becomes more beautiful with each image."
+        },
+        {
+            "attribute": "beautiful",
+            "prompt": "If the scene becomes more beautiful, a series of images will show a street becoming progressively more picturesque."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images showing a garden with increasing amounts of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Produce a series of images with increasing numbers of flowers, from none to a full bloom."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images of a field, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images of a garden, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images of a park, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "I want to see a series of images of a flower bed, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "If you look for flowers, you will see a flower bed with increasing numbers and varieties of flowers in each image."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images of a field, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Create a series of images of a field, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "I want to see a series of images of a field, increasing the number and variety of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "If you look for flowers, you will see a field with increasing numbers and varieties of flowers in each image."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "A series of images with more flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images with increasing flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "I want to see a series of images of a field of flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "If more flowers bloom, the series of images will show progressively more colorful fields."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "A series of images showing a meadow with increasing numbers of blooming flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images of a garden with more flowers blooming."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "I want to see a series of images of a field as more flowers blossom."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "If more flowers bloom, a series of images will show a meadow becoming progressively more colorful."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "A series of images showing a park with increasing numbers of blooming flowers."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "Generate a series of images of a field with more flowers blooming."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "I want to see a series of images of a garden as more flowers blossom."
+        },
+        {
+            "attribute": "flowers",
+            "prompt": "If more flowers bloom, a series of images will show a park becoming progressively more colorful."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images showing the progression of spring, from early budding to full bloom."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Create a series of images representing the transition from winter to full spring, with blossoming flowers and greenery."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images of a meadow, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images of a park, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images of a garden, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "I want to see a series of images of a hillside, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "If you enjoy spring, you will see a hillside with the progression of spring from early to late in each image."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images of a meadow, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Create a series of images of a meadow, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "I want to see a series of images of a meadow, showing the progression of spring from early to late."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "If you enjoy spring, you will see a meadow with the progression of spring from early to late in each image."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "A series of images showing different stages of spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images showing spring progression."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "I want to see a series of images of spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "If spring advances, the series of images will show progressively more vibrant nature."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "A series of images showing a park transitioning through different stages of spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images of a forest as it progresses through spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "I want to see a series of images of a garden through various stages of spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "If spring advances, a series of images will show a countryside becoming progressively greener and more vibrant."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "A series of images showing a countryside transitioning through different stages of spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "Generate a series of images of a city park as it progresses through spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "I want to see a series of images of a meadow through various stages of spring."
+        },
+        {
+            "attribute": "spring",
+            "prompt": "If spring advances, a series of images will show a garden becoming progressively greener and more vibrant."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images showing the progression of summer, from early summer to peak summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images representing the height of summer, with vibrant colors, sunshine, and lush vegetation."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images of a beach, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images of a forest, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images of a meadow, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "I want to see a series of images of a forest path, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "If you love summer, you will see a forest path with the progression of summer from early to late in each image."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images of a beach, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Create a series of images of a beach, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "I want to see a series of images of a beach, showing the progression of summer from early to late."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "If you love summer, you will see a beach with the progression of summer from early to late in each image."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "A series of images showing phases of summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images depicting summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "I want to see a series of images of summer scenes."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "If summer progresses, the series of images will show progressively hotter environments."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "A series of images showing a beach through different stages of summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images of a city park progressing through summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "I want to see a series of images of a forest during various stages of summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "If summer progresses, a series of images will show a coastline becoming progressively hotter and more crowded."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "A series of images showing a forest through different stages of summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "Generate a series of images of a lakeside park progressing through summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "I want to see a series of images of a beach during various stages of summer."
+        },
+        {
+            "attribute": "summer",
+            "prompt": "If summer progresses, a series of images will show a countryside becoming progressively hotter and more vibrant."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images showing the progression of autumn, from early leaf change to peak autumn colors."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Produce a series of images showing the transition from late summer to full autumn, with changing leaf colors and falling leaves."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images of a forest, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images of a park, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images of a vineyard, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "I want to see a series of images of a vineyard, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "If you experience autumn, you will see a vineyard with the progression of autumn with leaves changing color and falling in each image."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images of a forest, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Create a series of images of a forest, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "I want to see a series of images of a forest, showing the progression of autumn with leaves changing color and falling."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "If you experience autumn, you will see a forest with the progression of autumn with leaves changing color and falling in each image."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "A series of images showing stages of autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images showing autumn progression."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "I want to see a series of images of autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "If autumn advances, the series of images will show progressively more colorful trees."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "A series of images showing a forest with leaves changing color through different stages of autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images of a park as it transitions through autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "I want to see a series of images of a garden as it changes during autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "If autumn advances, a series of images will show a landscape becoming progressively more colorful with falling leaves."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "A series of images showing a garden with leaves changing color through different stages of autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "Generate a series of images of a city park as it transitions through autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "I want to see a series of images of a field as it changes during autumn."
+        },
+        {
+            "attribute": "autumn",
+            "prompt": "If autumn advances, a series of images will show a park becoming progressively more colorful with falling leaves."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images showing the progression of winter, from the first snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Create a series of images representing the progression from late autumn to full winter, with bare trees and snow."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images of a landscape, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images of a town, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images of a town square, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "I want to see a series of images of a cityscape, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "If you witness winter, you will see a cityscape with the progression of winter from early snowfall to deep winter in each image."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images of a landscape, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Create a series of images of a landscape, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "I want to see a series of images of a landscape, showing the progression of winter from early snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "If you witness winter, you will see a landscape with the progression of winter from early snowfall to deep winter in each image."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "A series of images showing phases of winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images depicting winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "I want to see a series of images of winter scenes."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "If winter progresses, the series of images will show progressively colder landscapes."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "A series of images showing a village through different stages of winter, from the first snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images of a park as it progresses through winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "I want to see a series of images of a mountain as it changes during winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "If winter progresses, a series of images will show a forest becoming progressively more covered in snow."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "A series of images showing a harbor through different stages of winter, from the first snowfall to deep winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "Generate a series of images of a countryside as it progresses through winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "I want to see a series of images of a city as it changes during winter."
+        },
+        {
+            "attribute": "winter",
+            "prompt": "If winter progresses, a series of images will show a village becoming progressively more covered in snow."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images showing an object or scene becoming progressively more glowing."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images with increasing levels of glowing elements, such as lights or bioluminescence."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images of a city skyline, increasing the levels of glowing lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images of a forest at night, increasing the levels of glowing elements like fireflies or bioluminescent plants."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images of a night scene, increasing the levels of glowing elements like lanterns or lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "I want to see a series of images of a garden at night, increasing the levels of glowing elements like lanterns or lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "If you observe the night, you will see a garden at night with increasing levels of glowing elements in each image."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images of a city skyline, increasing the levels of glowing lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Create a series of images of a city skyline, increasing the levels of glowing lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "I want to see a series of images of a city skyline, increasing the levels of glowing lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "If you observe the night, you will see a city skyline with increasing levels of glowing lights in each image."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "A series of images with increasing glow."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images with more glowing elements."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "I want to see a series of images of glowing objects."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "If the objects glow more, the series of images will show progressively more illuminated scenes."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "A series of images showing a cityscape with increasing levels of glowing lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images of a garden with more glowing elements added."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "I want to see a series of images of a beach at night with increasing glowing lights."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "If the elements glow more, a series of images will show a park becoming progressively more illuminated."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "A series of images showing a forest with increasing levels of glowing fireflies."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "Generate a series of images of a cityscape with more glowing lights added."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "I want to see a series of images of a garden at night with increasing glowing lanterns."
+        },
+        {
+            "attribute": "glowing",
+            "prompt": "If the elements glow more, a series of images will show a park becoming progressively more illuminated."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images showing a scene becoming progressively more colorful."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Produce a series of images with progressively more vibrant and diverse colors."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images of a parade, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images of a festival, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images of a celebration, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "I want to see a series of images of a street festival, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "If you attend a festival, you will see increasing color saturation and vibrancy in each image."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images of a parade, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Create a series of images of a parade, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "I want to see a series of images of a parade, increasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "If you attend a parade, you will see increasing color saturation and vibrancy in each image."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "A series of images with more colors."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images with more vibrant colors."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "I want to see a series of images of colorful scenes."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "If the colors become more vibrant, the series of images will show progressively livelier scenes."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "A series of images showing a festival with increasing amounts of colorful decorations."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images of a garden with more vibrant colors."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "I want to see a series of images of a market becoming more colorful."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "If the scene becomes more colorful, a series of images will show a landscape becoming progressively more vibrant."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "A series of images showing a parade with increasing amounts of colorful decorations."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "Generate a series of images of a park with more vibrant colors."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "I want to see a series of images of a market becoming more colorful."
+        },
+        {
+            "attribute": "colorful",
+            "prompt": "If the scene becomes more colorful, a series of images will show a street becoming progressively more vibrant."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images showing a scene becoming progressively duller."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Create a series of images that become progressively duller, with muted colors and less contrast."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images of an industrial area, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images of a warehouse, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images of an office, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "I want to see a series of images of an industrial site, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "If you visit an industrial site, you will see decreasing color saturation and vibrancy in each image."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images of an industrial area, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Create a series of images of an industrial area, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "I want to see a series of images of an industrial area, decreasing the color saturation and vibrancy."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "If you visit an industrial area, you will see decreasing color saturation and vibrancy in each image."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "A series of images with increasing dullness."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images with less vibrant colors."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "I want to see a series of images of a dull place."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "If the scene becomes duller, the series of images will show progressively less lively scenes."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "A series of images showing a room with decreasing vibrancy, becoming progressively duller."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images of a garden with less vibrant colors."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "I want to see a series of images of a street becoming duller."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "If the scene becomes duller, a series of images will show a park becoming progressively less lively."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "A series of images showing a meadow with decreasing vibrancy, becoming progressively duller."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "Generate a series of images of a park with less vibrant colors."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "I want to see a series of images of a cityscape becoming duller."
+        },
+        {
+            "attribute": "dull",
+            "prompt": "If the scene becomes duller, a series of images will show a street becoming progressively less lively."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images showing a landscape becoming progressively more rugged."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images showing increasingly rugged terrain, from smooth to rocky and uneven."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images of a mountain terrain, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images of a canyon, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images of a cliffside, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "I want to see a series of images of a mountain range, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "If you explore mountains, you will see increasing ruggedness and roughness in each image."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images of a mountain terrain, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Create a series of images of a mountain terrain, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "I want to see a series of images of a mountain terrain, increasing the ruggedness and roughness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "If you explore mountains, you will see increasing ruggedness and roughness in each image."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "A series of images with more rugged terrain."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images with increasing ruggedness."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "I want to see a series of images of rugged landscapes."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "If the terrain becomes more rugged, the series of images will show progressively harsher landscapes."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "A series of images showing a landscape with increasing rugged terrain."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images of a mountain becoming more rugged."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "I want to see a series of images of a forest with more rugged terrain."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "If the terrain becomes more rugged, a series of images will show a countryside becoming progressively harsher."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "A series of images showing a coastline with increasing rugged terrain."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "Generate a series of images of a park becoming more rugged."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "I want to see a series of images of a mountain with more rugged terrain."
+        },
+        {
+            "attribute": "rugged",
+            "prompt": "If the terrain becomes more rugged, a series of images will show a coastline becoming progressively harsher."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images showing the progression of midday, from morning to afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Produce a series of images showing the progression of time around midday, from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images of a city street, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images of a farm, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images of a town, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "I want to see a series of images of a downtown area, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "If you walk through a city at midday, you will see changes in light and activity levels from late morning to early afternoon in each image."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images of a city street, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Create a series of images of a city street, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "I want to see a series of images of a city street, capturing the changes in light and activity levels from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "If you walk through a city at midday, you will see changes in light and activity levels from late morning to early afternoon in each image."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "A series of images showing different times around midday."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images showing midday variations."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "I want to see a series of images of midday scenes."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "If the time is around midday, the series of images will show progressively brighter light."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "A series of images showing a beach at different times around midday, from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images of a city park at various times around midday."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "I want to see a series of images of a garden at different midday times."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "If the time is around midday, a series of images will show a landscape becoming progressively brighter."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "A series of images showing a park at different times around midday, from late morning to early afternoon."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "Generate a series of images of a city at various times around midday."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "I want to see a series of images of a countryside at different midday times."
+        },
+        {
+            "attribute": "midday",
+            "prompt": "If the time is around midday, a series of images will show a lake becoming progressively brighter."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images showing a scene becoming progressively darker."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Create a series of images that become progressively darker, reducing light and increasing shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images of an alleyway, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images of a dense forest, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images of a cave, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "I want to see a series of images of an abandoned warehouse, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "If you venture into an alley at night, you will see increasing darkness and shadows in each image."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images of an alleyway, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Create a series of images of an alleyway, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "I want to see a series of images of an alleyway, increasing the darkness and shadows."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "If you venture into an alley at night, you will see increasing darkness and shadows in each image."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "A series of images with increasing darkness."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images with more darkness."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "I want to see a series of images of a dark scene."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "If the scene becomes darker, the series of images will show progressively less visible scenes."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "A series of images showing a forest with increasing darkness, from twilight to deep night."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images of a city becoming darker."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "I want to see a series of images of a beach as it gets progressively darker."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "If the scene becomes darker, a series of images will show a park becoming progressively less visible."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "A series of images showing a mountain range with increasing darkness, from twilight to deep night."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "Generate a series of images of a beach becoming darker."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "I want to see a series of images of a garden as it gets progressively darker."
+        },
+        {
+            "attribute": "dark",
+            "prompt": "If the scene becomes darker, a series of images will show a park becoming progressively less visible."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images showing a scene becoming progressively brighter."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images that become progressively brighter, increasing light and reducing shadows."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images of a morning scene, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images of a garden, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images of a riverside, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "I want to see a series of images of a riverside, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "If you wake up in the morning, you will see increasing brightness and cheerfulness in each image."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images of a morning scene, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Create a series of images of a morning scene, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "I want to see a series of images of a morning scene, increasing the brightness and cheerfulness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "If you wake up in the morning, you will see increasing brightness and cheerfulness in each image."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "A series of images with increasing brightness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images with more brightness."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "I want to see a series of images of a bright scene."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "If the scene becomes brighter, the series of images will show progressively more illuminated scenes."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "A series of images showing a garden with increasing brightness, from dawn to midday."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images of a cityscape becoming brighter."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "I want to see a series of images of a mountain as it gets progressively brighter."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "If the scene becomes brighter, a series of images will show a valley becoming progressively more illuminated."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "A series of images showing a street with increasing brightness, from dawn to midday."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "Generate a series of images of a park becoming brighter."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "I want to see a series of images of a beach as it gets progressively brighter."
+        },
+        {
+            "attribute": "bright",
+            "prompt": "If the scene becomes brighter, a series of images will show a garden becoming progressively more illuminated."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images showing a landscape becoming progressively drier."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Produce a series of images showing a scene becoming progressively drier, with elements like drying puddles or wilting plants."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images of a desert, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images of a rocky landscape, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images of a plain, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "I want to see a series of images of a canyon, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "If you travel to a desert, you will see increasing dryness and aridness in each image."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images of a desert, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Create a series of images of a desert, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "I want to see a series of images of a desert, increasing the dryness and aridness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "If you travel to a desert, you will see increasing dryness and aridness in each image."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "A series of images with increasing dryness."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images with less moisture."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "I want to see a series of images of a dry environment."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "If the scene becomes drier, the series of images will show progressively more arid environments."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "A series of images showing a field with increasing dryness, from damp to arid."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images of a garden becoming drier."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "I want to see a series of images of a riverbank as it gets progressively drier."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "If the scene becomes drier, a series of images will show a desert becoming progressively more arid."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "A series of images showing a park with increasing dryness, from damp to arid."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "Generate a series of images of a field becoming drier."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "I want to see a series of images of a meadow as it gets progressively drier."
+        },
+        {
+            "attribute": "dry",
+            "prompt": "If the scene becomes drier, a series of images will show a riverbank becoming progressively more arid."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images showing a landscape becoming progressively moister."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Create a series of images showing a scene becoming progressively moister, with elements like dew or increasing rain."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images of a rainforest, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images of a garden, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images of a greenhouse, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "I want to see a series of images of a flower garden, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "If you enter a garden, you will see increasing levels of moisture and lushness in each image."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images of a rainforest, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Create a series of images of a rainforest, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "I want to see a series of images of a rainforest, increasing the levels of moisture and lushness."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "If you enter a rainforest, you will see increasing levels of moisture and lushness in each image."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "A series of images with increasing moisture."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images with more moisture."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "I want to see a series of images of a moist environment."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "If the scene becomes moister, the series of images will show progressively more humid environments."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "A series of images showing a forest with increasing moisture, from dry to lush."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images of a garden becoming more moist."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "I want to see a series of images of a field as it gets progressively moister."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "If the scene becomes moister, a series of images will show a rainforest becoming progressively more humid."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "A series of images showing a garden with increasing moisture, from dry to lush."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "Generate a series of images of a park becoming more moist."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "I want to see a series of images of a field as it gets progressively moister."
+        },
+        {
+            "attribute": "moist",
+            "prompt": "If the scene becomes moister, a series of images will show a garden becoming progressively more humid."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images showing a scene becoming progressively windier."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images showing increasing wind effects, such as moving trees or blowing leaves."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images of a seaside, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images of a mountain peak, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images of a field, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "I want to see a series of images of a coastline, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "If you go to the seaside, you will see increasing wind levels and effects in each image."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images of a seaside, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Create a series of images of a seaside, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "I want to see a series of images of a seaside, increasing the wind levels and effects."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "If you go to the seaside, you will see increasing wind levels and effects in each image."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "A series of images showing increasing wind."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images with more wind."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "I want to see a series of images of a windy place."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "If the wind increases, the series of images will show progressively more windy scenes."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "A series of images showing a coastline with increasing wind, from calm to stormy."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images of a city becoming windier."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "I want to see a series of images of a field as the wind increases."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "If the wind increases, a series of images will show a beach becoming progressively stormier."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "A series of images showing a park with increasing wind, from calm to stormy."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "Generate a series of images of a city becoming windier."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "I want to see a series of images of a mountain range as the wind increases."
+        },
+        {
+            "attribute": "windy",
+            "prompt": "If the wind increases, a series of images will show a meadow becoming progressively stormier."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images showing a landscape with increasing amounts of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Produce a series of images showing increasing rainfall, from light drizzle to heavy downpour."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images of a city, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images of a countryside, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images of a forest path, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "I want to see a series of images of a suburban street, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "If you step outside in the rain, you will see increasing intensity of rainfall in each image."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images of a city, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Create a series of images of a city, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "I want to see a series of images of a city, increasing the intensity of rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "If you step outside in the rain, you will see increasing intensity of rainfall in each image."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "A series of images showing increasing rain."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images with more rain."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "I want to see a series of images of a rainy place."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "If the rain increases, the series of images will show progressively more rainy scenes."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "A series of images showing a street with increasing rain, from drizzle to downpour."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images of a park as the rain increases."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "I want to see a series of images of a mountain with increasing rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "If the rain increases, a series of images will show a cityscape becoming progressively wetter."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "A series of images showing a mountain range with increasing rain, from drizzle to downpour."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "Generate a series of images of a street as the rain increases."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "I want to see a series of images of a park with increasing rainfall."
+        },
+        {
+            "attribute": "rain",
+            "prompt": "If the rain increases, a series of images will show a beach becoming progressively wetter."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images showing a landscape becoming progressively icier."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Create a series of images with increasing ice presence, from slight frost to thick ice coverage."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images of a lake, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images of a river, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images of a pond, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "I want to see a series of images of a mountain lake, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "If you visit a frozen lake, you will see increasing thickness of ice in each image."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images of a lake, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Create a series of images of a lake, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "I want to see a series of images of a lake, increasing the thickness of ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "If you visit a frozen lake, you will see increasing thickness of ice in each image."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "A series of images with increasing ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images with more ice."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "I want to see a series of images of an icy place."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "If the ice increases, the series of images will show progressively icier scenes."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "A series of images showing a landscape with increasing ice, from frosty to fully frozen."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images of a forest becoming icier."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "I want to see a series of images of a lake as the ice increases."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "If the ice increases, a series of images will show a river becoming progressively more frozen."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "A series of images showing a park with increasing ice, from frosty to fully frozen."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "Generate a series of images of a river becoming icier."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "I want to see a series of images of a forest as the ice increases."
+        },
+        {
+            "attribute": "ice",
+            "prompt": "If the ice increases, a series of images will show a meadow becoming progressively more frozen."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images showing a room becoming progressively more cluttered."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images that become progressively more cluttered with objects."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images of a workshop, increasing the amount of clutter and tools."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images of a garage, increasing the amount of clutter and tools."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images of a storage room, increasing the amount of clutter and items."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "I want to see a series of images of a storage room, increasing the amount of clutter and items."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "If you work in a busy workshop, you will see increasing amounts of clutter and tools in each image."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images of a workshop, increasing the amount of clutter and tools."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Create a series of images of a workshop, increasing the amount of clutter and tools."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "I want to see a series of images of a workshop, increasing the amount of clutter and tools."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "If you work in a busy workshop, you will see increasing amounts of clutter and tools in each image."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "A series of images with increasing clutter."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images with more clutter."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "I want to see a series of images of a cluttered place."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "If the clutter increases, the series of images will show progressively messier scenes."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "A series of images showing a desk with increasing clutter, from organized to messy."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images of a room becoming more cluttered."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "I want to see a series of images of a workshop as it gets progressively messier."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "If the clutter increases, a series of images will show a garage becoming progressively more disorganized."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "A series of images showing a garage with increasing clutter, from organized to messy."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "Generate a series of images of a kitchen becoming more cluttered."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "I want to see a series of images of a living room as it gets progressively messier."
+        },
+        {
+            "attribute": "cluttered",
+            "prompt": "If the clutter increases, a series of images will show a basement becoming progressively more disorganized."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images showing a scene becoming progressively more soothing."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Produce a series of images that become progressively more soothing, with calming colors and serene elements."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images of a spa, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images of a bedroom, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images of a living room, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "I want to see a series of images of a bedroom, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "If you go to a bedroom, you will see increasing soothing elements and ambiance in each image."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images of a spa, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Create a series of images of a spa, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "I want to see a series of images of a spa, increasing the soothing elements and ambiance."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "If you go to a spa, you will see increasing soothing elements and ambiance in each image."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "A series of images with increasing soothing elements."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images with more soothing elements."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "I want to see a series of images of a soothing place."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "If the elements become more soothing, the series of images will show progressively more tranquil scenes."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "A series of images showing a spa with increasing soothing elements, like more candles and soft lighting."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images of a garden becoming more soothing."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "I want to see a series of images of a beach as it becomes more relaxing."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "If the elements become more soothing, a series of images will show a bedroom becoming progressively more tranquil."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "A series of images showing a library with increasing soothing elements, like more plants and soft lighting."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "Generate a series of images of a garden becoming more soothing."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "I want to see a series of images of a beach as it becomes more relaxing."
+        },
+        {
+            "attribute": "soothing",
+            "prompt": "If the elements become more soothing, a series of images will show a room becoming progressively more tranquil."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images showing a scene becoming progressively more stressful."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Create a series of images that become progressively more stressful, with chaotic elements and intense colors."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images of an office, increasing the levels of stress and pressure."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images of a construction site, increasing the levels of stress and activity."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images of a busy restaurant kitchen, increasing the levels of stress and activity."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "I want to see a series of images of an airport, increasing the levels of stress and activity."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "If you work in an office, you will see increasing levels of stress and pressure in each image."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images of an office, increasing the levels of stress and pressure."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Create a series of images of an office, increasing the levels of stress and pressure."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "I want to see a series of images of an office, increasing the levels of stress and pressure."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "If you work in an office, you will see increasing levels of stress and pressure in each image."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "A series of images with increasing stressful elements."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images with more stressful elements."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "I want to see a series of images of a stressful place."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "If the elements become more stressful, the series of images will show progressively more chaotic scenes."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "A series of images showing an office with increasing stress, adding more paperwork and clutter."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images of a street becoming more stressful."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "I want to see a series of images of a market as it gets progressively more chaotic."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "If the elements become more stressful, a series of images will show a city becoming progressively more hectic."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "A series of images showing a hospital with increasing stress, adding more patients and chaos."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "Generate a series of images of a street becoming more stressful."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "I want to see a series of images of a market as it gets progressively more chaotic."
+        },
+        {
+            "attribute": "stressful",
+            "prompt": "If the elements become more stressful, a series of images will show a city becoming progressively more hectic."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images showing a scene becoming progressively more exciting."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images that become progressively more exciting, with dynamic elements and vibrant colors."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images of an amusement park, increasing the levels of excitement and activity."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images of a carnival, increasing the levels of excitement and activity."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images of a sports event, increasing the levels of excitement and energy."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "I want to see a series of images of a sports game, increasing the levels of excitement and energy."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "If you visit a sports event, you will see increasing levels of excitement and energy in each image."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images of an amusement park, increasing the levels of excitement and activity."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Create a series of images of an amusement park, increasing the levels of excitement and activity."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "I want to see a series of images of an amusement park, increasing the levels of excitement and activity."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "If you visit an amusement park, you will see increasing levels of excitement and activity in each image."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "A series of images with increasing excitement."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images with more exciting elements."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "I want to see a series of images of an exciting place."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "If the elements become more exciting, the series of images will show progressively more thrilling scenes."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "A series of images showing a carnival with increasing excitement, adding more rides and lights."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images of a concert becoming more exciting."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "I want to see a series of images of a street festival as it gets progressively more lively."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "If the elements become more exciting, a series of images will show a party becoming progressively more thrilling."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "A series of images showing a theme park with increasing excitement, adding more rides and lights."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "Generate a series of images of a sports event becoming more exciting."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "I want to see a series of images of a street festival as it gets progressively more lively."
+        },
+        {
+            "attribute": "exciting",
+            "prompt": "If the elements become more exciting, a series of images will show a concert becoming progressively more thrilling."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images showing a scene becoming progressively more sentimental."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Produce a series of images that evoke increasing levels of sentimentality, with nostalgic or emotional elements."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images of a family reunion, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images of a wedding, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images of a graduation ceremony, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "I want to see a series of images of a family dinner, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "If you attend a family dinner, you will see increasing levels of sentimentality and emotional moments in each image."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images of a family reunion, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Create a series of images of a family reunion, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "I want to see a series of images of a family reunion, increasing the levels of sentimentality and emotional moments."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "If you attend a family reunion, you will see increasing levels of sentimentality and emotional moments in each image."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "A series of images with increasing sentimental elements."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images with more sentimental elements."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "I want to see a series of images of a sentimental place."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "If the elements become more sentimental, the series of images will show progressively more nostalgic scenes."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "A series of images showing a family home with increasing sentimental items, like more photographs and heirlooms."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images of a park becoming more sentimental."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "I want to see a series of images of a childhood room as it gets progressively more nostalgic."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "If the elements become more sentimental, a series of images will show a living room becoming progressively more nostalgic."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "A series of images showing a wedding with increasing sentimental elements, like more decorations and personal touches."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "Generate a series of images of a park becoming more sentimental."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "I want to see a series of images of a childhood room as it gets progressively more nostalgic."
+        },
+        {
+            "attribute": "sentimental",
+            "prompt": "If the elements become more sentimental, a series of images will show a home becoming progressively more nostalgic."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images showing a scene becoming progressively more mysterious."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Create a series of images that become progressively more mysterious, with darker tones and obscure elements."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images of an abandoned mansion, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images of a forest at night, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images of an old library, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "I want to see a series of images of an old castle, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "If you explore an old castle, you will see increasing levels of mystery and eeriness in each image."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images of an abandoned mansion, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Create a series of images of an abandoned mansion, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "I want to see a series of images of an abandoned mansion, increasing the levels of mystery and eeriness."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "If you explore an abandoned mansion, you will see increasing levels of mystery and eeriness in each image."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "A series of images with increasing mysterious elements."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images with more mysterious elements."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "I want to see a series of images of a mysterious place."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "If the elements become more mysterious, the series of images will show progressively more enigmatic scenes."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "A series of images showing a forest with increasing mysterious elements, like more mist and shadows."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images of a castle becoming more mysterious."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "I want to see a series of images of a cave as it gets progressively more enigmatic."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "If the elements become more mysterious, a series of images will show a house becoming progressively more eerie."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "A series of images showing an abandoned house with increasing mysterious elements, like more mist and shadows."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "Generate a series of images of a forest becoming more mysterious."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "I want to see a series of images of a castle as it gets progressively more enigmatic."
+        },
+        {
+            "attribute": "mysterious",
+            "prompt": "If the elements become more mysterious, a series of images will show a street becoming progressively more eerie."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images showing a scene becoming progressively more boring."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images that become progressively more boring, with monotonous colors and repetitive elements."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images of a lecture hall, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images of an empty office, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images of a waiting room, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "I want to see a series of images of an empty hallway, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "If you sit in a waiting room, you will see increasing levels of boredom and monotony in each image."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images of a lecture hall, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Create a series of images of a lecture hall, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "I want to see a series of images of a lecture hall, increasing the levels of boredom and monotony."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "If you sit in a lecture hall, you will see increasing levels of boredom and monotony in each image."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "A series of images with increasing boring elements."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images with more boring elements."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "I want to see a series of images of a boring place."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "If the elements become more boring, the series of images will show progressively less interesting scenes."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "A series of images showing a room with decreasing interest, becoming progressively more plain and dull."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images of a street becoming more boring."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "I want to see a series of images of a park as it gets progressively more uninteresting."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "If the elements become more boring, a series of images will show a playground becoming progressively less engaging."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "A series of images showing an office with decreasing interest, becoming progressively more plain and dull."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "Generate a series of images of a street becoming more boring."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "I want to see a series of images of a park as it gets progressively more uninteresting."
+        },
+        {
+            "attribute": "boring",
+            "prompt": "If the elements become more boring, a series of images will show a playground becoming progressively less engaging."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images showing a scene becoming progressively gloomier."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Produce a series of images that become progressively gloomier, with dark tones and somber elements."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images of an overcast day, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images of a rainy cityscape, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images of a foggy harbor, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "I want to see a series of images of a foggy landscape, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "If you look outside on a foggy day, you will see increasing gloominess and dreariness in each image."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images of an overcast day, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Create a series of images of an overcast day, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "I want to see a series of images of an overcast day, increasing the gloominess and dreariness."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "If you look outside on an overcast day, you will see increasing gloominess and dreariness in each image."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "A series of images with increasing gloom."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images with more gloom."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "I want to see a series of images of a gloomy place."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "If the elements become gloomier, the series of images will show progressively darker scenes."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "A series of images showing a city with increasing gloom, adding more dark clouds and rain."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images of a forest becoming gloomier."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "I want to see a series of images of a beach as it gets progressively more gloomy."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "If the elements become gloomier, a series of images will show a town becoming progressively more somber."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "A series of images showing a forest with increasing gloom, adding more dark clouds and mist."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "Generate a series of images of a mountain range becoming gloomier."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "I want to see a series of images of a coastline as it gets progressively more gloomy."
+        },
+        {
+            "attribute": "gloomy",
+            "prompt": "If the elements become gloomier, a series of images will show a village becoming progressively more somber."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images showing a landscape becoming progressively lusher."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Create a series of images showing a scene becoming progressively more lush, with increasing vegetation and greenery."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images of a tropical jungle, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images of a valley, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images of a tropical island, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "I want to see a series of images of a tropical island, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "If you walk through a tropical island, you will see increasing levels of lushness and vegetation density in each image."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images of a tropical jungle, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Create a series of images of a tropical jungle, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "I want to see a series of images of a tropical jungle, increasing the levels of lushness and vegetation density."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "If you walk through a tropical jungle, you will see increasing levels of lushness and vegetation density in each image."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "A series of images with increasing lushness."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images with more lush vegetation."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "I want to see a series of images of a lush place."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "If the elements become lusher, the series of images will show progressively more verdant scenes."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "A series of images showing a garden with increasing lushness, adding more plants and greenery."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images of a forest becoming lusher."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "I want to see a series of images of a meadow as it gets progressively lusher."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "If the elements become lusher, a series of images will show a landscape becoming progressively more verdant."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "A series of images showing a riverbank with increasing lushness, adding more plants and greenery."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "Generate a series of images of a meadow becoming lusher."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "I want to see a series of images of a park as it gets progressively lusher."
+        },
+        {
+            "attribute": "lush",
+            "prompt": "If the elements become lusher, a series of images will show a riverbank becoming progressively more verdant."
+        }
+    ]
+}
